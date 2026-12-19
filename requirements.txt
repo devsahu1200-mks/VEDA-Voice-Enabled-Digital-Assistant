@@ -1,0 +1,13 @@
+customtkinter
+google-genai
+requests
+faster-whisper
+sounddevice
+numpy
+pyttsx3
+psutil
+pyautogui
+pillow
+ddgs
+pycaw; sys_platform == "win32"
+comtypes; sys_platform == "win32"
